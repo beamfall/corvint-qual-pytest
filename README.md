@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [python-poetry/poetry](https://github.com/python-poetry/poetry) at commit `2ff8206a5117bd6cc945eb024426497224580d87`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 # Poetry: Python packaging and dependency management made easy
 
 [![Poetry](https://img.shields.io/endpoint?url=https://python-poetry.org/badge/v0.json)](https://python-poetry.org/)
